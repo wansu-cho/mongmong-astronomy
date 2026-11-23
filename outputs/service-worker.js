@@ -1,4 +1,4 @@
-const CACHE_NAME = "mongmong-astronomy-v49";
+const CACHE_NAME = "mongmong-astronomy-v50";
 const ASSETS = [
   "./",
   "./index.html",
